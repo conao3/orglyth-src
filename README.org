@@ -12,16 +12,15 @@
 
 * Overview
 
-This repository contains the raw source files for [[https://conao3.com][conao3.com]].
+This repository keeps the Org source files of conao's blog. The site at [[https://s.conao3.com/][s.conao3.com]] is built from [[https://github.com/conao3/blog-stasis-src][conao3/blog-stasis-src]].
 
 * Getting Started
 
-Clone and build the project:
+Clone the repository and read the Org files under ~src/~:
 
 #+begin_src sh
 git clone https://github.com/conao3/orglyth-src.git
 cd orglyth-src
-make
 #+end_src
 
 * Contributing
